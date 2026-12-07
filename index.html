@@ -36,7 +36,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(9, 11, 16, 0.9);
+      background: rgba(9, 11, 16, 0.92);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
@@ -67,7 +67,9 @@
       height: 40px;
       border-radius: 50%;
       object-fit: cover;
+      object-position: center 15%;
       border: 2px solid var(--accent);
+      background-color: #ffffff;
     }
 
     nav {
@@ -88,10 +90,24 @@
       color: #ffffff;
     }
 
+    /* Large Featured Profile Image at the Top */
+    .hero-avatar {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 15%;
+      border: 3px solid #ffffff;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.55);
+      margin: 0 auto 1.25rem;
+      display: block;
+      background-color: #ffffff;
+    }
+
     /* Full-Bleed Background Sections */
     .bg-banner {
       position: relative;
-      min-height: 75vh;
+      min-height: 78vh;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -191,7 +207,7 @@
   <header>
     <div class="nav-container">
       <a href="#lumo-ai" class="brand">
-        <img src="profile.jpg" alt="Tanuj Patel" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23e11d48%22/><text x=%2250%22 y=%2262%22 font-size=%2242%22 font-family=%22sans-serif%22 font-weight=%22bold%22 fill=%22white%22 text-anchor=%22middle%22>TP</text></svg>'" />
+        <img src="profile.png" alt="Tanuj Patel" />
         <span>Tanuj Patel</span>
       </a>
       <nav>
@@ -202,9 +218,10 @@
     </div>
   </header>
 
-  <!-- Section 1: Lumo AI with Website Screenshot Background -->
+  <!-- Section 1: Profile Image + Lumo AI with Website Screenshot Background -->
   <section id="lumo-ai" class="bg-banner" style="background-image: url('lumo-preview.png');">
     <div class="banner-content">
+      <img src="profile.png" alt="Tanuj Patel" class="hero-avatar" />
       <span class="badge">Built Independently by Tanuj Patel</span>
       <h1>Welcome to My Website</h1>
       <p>
