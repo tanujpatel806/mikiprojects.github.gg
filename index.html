@@ -79,20 +79,36 @@
 
     nav {
       display: flex;
-      gap: 1.25rem;
+      gap: 0.85rem;
       align-items: center;
     }
 
-    nav a {
-      color: var(--text-muted);
+    .social-icon-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      color: #ffffff;
       text-decoration: none;
-      font-size: 0.92rem;
-      font-weight: 500;
-      transition: color 0.2s;
+      transition: transform 0.2s, background-color 0.2s, border-color 0.2s;
     }
 
-    nav a:hover {
-      color: #ffffff;
+    .social-icon-link:hover {
+      transform: translateY(-2px);
+    }
+
+    .social-icon-link.linkedin:hover {
+      background-color: #0a66c2;
+      border-color: #0a66c2;
+    }
+
+    .social-icon-link.twitter:hover {
+      background-color: #1da1f2;
+      border-color: #1da1f2;
     }
 
     /* Large Featured Profile Image at the Top */
@@ -208,16 +224,27 @@
 </head>
 <body>
 
-  <!-- Navigation Bar with Direct Hiring & Social Links -->
+  <!-- Navigation Bar with Official LinkedIn & Twitter Icons -->
   <header>
     <div class="nav-container">
       <a href="#lumo-ai" class="brand">
         <img src="image.png" alt="Tanuj Patel" />
         <span>Tanuj Patel</span>
       </a>
-      <nav>
-        <a href="https://www.linkedin.com/in/tanuj-patel-15905a266/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://x.com/tanujpa10288178" target="_blank" rel="noopener">Twitter</a>
+      <nav aria-label="Social profiles">
+        <!-- LinkedIn Official Icon -->
+        <a href="https://www.linkedin.com/in/tanuj-patel-15905a266/" target="_blank" rel="noopener" class="social-icon-link linkedin" title="LinkedIn" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+          </svg>
+        </a>
+
+        <!-- Twitter / X Official Icon -->
+        <a href="https://x.com/tanujpa10288178" target="_blank" rel="noopener" class="social-icon-link twitter" title="Twitter" aria-label="Twitter">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+          </svg>
+        </a>
       </nav>
     </div>
   </header>
@@ -229,7 +256,7 @@
       <span class="badge">Open to Opportunities &bull; Built by Tanuj Patel</span>
       <h1>Welcome to My Website</h1>
       <p>
-        Explore <strong>Lumo AI</strong>—my custom web application built from scratch to edit, compress, and upscale images up to 4K resolution with minimal detail loss. Connect with me directly on LinkedIn or Twitter above for hiring and collaborations.
+        Explore <strong>Lumo AI</strong>—my custom web application built from scratch to edit, compress, and upscale images up to 4K resolution with minimal detail loss. Connect with me directly via the LinkedIn or Twitter icons above for hiring and collaborations.
       </p>
       <a href="https://github.com/tanujpatel806" target="_blank" rel="noopener" class="btn">View on GitHub</a>
     </div>
